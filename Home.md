@@ -1,1 +1,1 @@
-Welcome to the MindRoute wiki!
+# [위키 홈 클릭하여 방문](https://github.com/lukehemmin/MindRoute/blob/main/wiki/Home.md)
